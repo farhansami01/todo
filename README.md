@@ -1,6 +1,18 @@
-# Welcome to your Expo app 👋
+# Welcome to our Todo - Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is a Todo list app, created using [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+
+This app helps in organising, and managing time and tasks.
+
+## Features
+
+- Tasks writing
+- Theme
+- delete completed work
+
+## Screenshot
+
+![TodoApp](todolist.PNG)
 
 ## Get started
 
